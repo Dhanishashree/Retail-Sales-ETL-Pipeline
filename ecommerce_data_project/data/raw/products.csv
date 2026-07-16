@@ -1,0 +1,99 @@
+product_id,product_name,category,unit_price,unit_cost,supplier_id
+1,Headphones - Variant 1,Electronics,494.68,240.77,6
+2,Headphones - Variant 2,Electronics,230.85,122.07,12
+3,Smartphone - Variant 1,Electronics,164.11,76.17,18
+4,Smartphone - Variant 2,Electronics,540.55,319.84,18
+5,Laptop - Variant 1,Electronics,667.54,373.3,4
+6,Laptop - Variant 2,Electronics,150.27,84.74,5
+7,Smartwatch - Variant 1,Electronics,842.56,477.04,15
+8,Smartwatch - Variant 2,Electronics,1017.25,621.99,7
+9,Smartwatch - Variant 3,Electronics,956.7,463.13,11
+10,Tablet - Variant 1,Electronics,104.19,51.93,18
+11,Tablet - Variant 2,Electronics,1181.95,712.38,15
+12,Tablet - Variant 3,Electronics,670.57,378.41,17
+13,Tablet - Variant 4,Electronics,634.6,362.01,16
+14,Camera - Variant 1,Electronics,624.14,357.39,15
+15,Camera - Variant 2,Electronics,521.91,240.69,24
+16,T-Shirt - Variant 1,Fashion,22.26,13.8,17
+17,T-Shirt - Variant 2,Fashion,105.28,66.12,22
+18,Jeans - Variant 1,Fashion,46.49,30.47,5
+19,Jeans - Variant 2,Fashion,146.84,102.72,15
+20,Jeans - Variant 3,Fashion,60.89,29.55,12
+21,Jeans - Variant 4,Fashion,140.47,65.22,3
+22,Jacket - Variant 1,Fashion,103.71,54.83,20
+23,Jacket - Variant 2,Fashion,135.71,92.82,5
+24,Jacket - Variant 3,Fashion,99.19,67.49,21
+25,Sneakers - Variant 1,Fashion,109.29,61.16,10
+26,Sneakers - Variant 2,Fashion,127.46,86.46,11
+27,Dress - Variant 1,Fashion,144.56,91.63,18
+28,Dress - Variant 2,Fashion,23.41,12.04,24
+29,Dress - Variant 3,Fashion,17.91,9.86,8
+30,Backpack - Variant 1,Fashion,48.08,28.72,9
+31,Backpack - Variant 2,Fashion,66.85,35.99,18
+32,Backpack - Variant 3,Fashion,121.15,79.1,12
+33,Blender - Variant 1,Home & Kitchen,26.68,16.72,3
+34,Blender - Variant 2,Home & Kitchen,140.13,85.91,1
+35,Blender - Variant 3,Home & Kitchen,198.19,110.66,15
+36,Blender - Variant 4,Home & Kitchen,19.23,11.4,2
+37,Cookware Set - Variant 1,Home & Kitchen,210.47,125.51,15
+38,Cookware Set - Variant 2,Home & Kitchen,118.02,66.32,19
+39,Cookware Set - Variant 3,Home & Kitchen,29.83,17.79,6
+40,Cookware Set - Variant 4,Home & Kitchen,275.33,140.94,12
+41,Vacuum Cleaner - Variant 1,Home & Kitchen,274.53,166.55,18
+42,Vacuum Cleaner - Variant 2,Home & Kitchen,292.52,185.1,19
+43,Vacuum Cleaner - Variant 3,Home & Kitchen,97.65,50.86,13
+44,Air Fryer - Variant 1,Home & Kitchen,81.58,44.33,22
+45,Air Fryer - Variant 2,Home & Kitchen,289.69,181.31,19
+46,Air Fryer - Variant 3,Home & Kitchen,216.97,117.49,19
+47,Air Fryer - Variant 4,Home & Kitchen,270.26,180.39,6
+48,Bedsheet Set - Variant 1,Home & Kitchen,151.83,71.79,22
+49,Bedsheet Set - Variant 2,Home & Kitchen,139.32,79.64,23
+50,Bedsheet Set - Variant 3,Home & Kitchen,294.98,196.77,11
+51,Bedsheet Set - Variant 4,Home & Kitchen,97.31,56.44,10
+52,Face Cream - Variant 1,Beauty,20.55,12.72,24
+53,Face Cream - Variant 2,Beauty,74.82,48.09,17
+54,Face Cream - Variant 3,Beauty,16.82,7.64,12
+55,Face Cream - Variant 4,Beauty,28.5,19.03,22
+56,Perfume - Variant 1,Beauty,46.35,27.69,6
+57,Perfume - Variant 2,Beauty,29.32,15.05,5
+58,Perfume - Variant 3,Beauty,29.61,16.68,15
+59,Shampoo - Variant 1,Beauty,34.31,21.58,20
+60,Shampoo - Variant 2,Beauty,18.55,9.32,12
+61,Lipstick - Variant 1,Beauty,32.38,17.34,14
+62,Lipstick - Variant 2,Beauty,53.69,26.06,13
+63,Lipstick - Variant 3,Beauty,70.52,46.67,12
+64,Lipstick - Variant 4,Beauty,38.54,18.24,5
+65,Sunscreen - Variant 1,Beauty,57.37,32.69,22
+66,Sunscreen - Variant 2,Beauty,18.4,10.62,10
+67,Yoga Mat - Variant 1,Sports,81.68,52.01,12
+68,Yoga Mat - Variant 2,Sports,140.45,70.61,21
+69,Yoga Mat - Variant 3,Sports,188.65,122.77,13
+70,Yoga Mat - Variant 4,Sports,90.48,53.74,16
+71,Dumbbells - Variant 1,Sports,204.68,116.05,12
+72,Dumbbells - Variant 2,Sports,193.02,103.65,9
+73,Running Shoes - Variant 1,Sports,96.82,58.73,4
+74,Running Shoes - Variant 2,Sports,37.14,20.77,15
+75,Cycling Helmet - Variant 1,Sports,148.12,85.72,13
+76,Cycling Helmet - Variant 2,Sports,171.0,89.41,12
+77,Cycling Helmet - Variant 3,Sports,181.76,113.79,6
+78,Football - Variant 1,Sports,214.0,115.36,20
+79,Football - Variant 2,Sports,135.59,94.82,3
+80,Football - Variant 3,Sports,146.96,71.64,5
+81,Football - Variant 4,Sports,198.0,123.65,13
+82,Fiction Novel - Variant 1,Books,19.7,9.81,4
+83,Fiction Novel - Variant 2,Books,27.89,15.45,12
+84,Cookbook - Variant 1,Books,36.38,22.16,19
+85,Cookbook - Variant 2,Books,38.49,20.49,23
+86,Cookbook - Variant 3,Books,8.54,4.5,15
+87,Self-Help Book - Variant 1,Books,35.56,22.27,22
+88,Self-Help Book - Variant 2,Books,37.47,25.6,13
+89,Self-Help Book - Variant 3,Books,8.02,5.21,17
+90,Self-Help Book - Variant 4,Books,24.45,12.04,9
+91,Biography - Variant 1,Books,30.67,13.8,21
+92,Biography - Variant 2,Books,35.0,16.17,12
+93,Biography - Variant 3,Books,20.83,11.58,21
+94,Biography - Variant 4,Books,18.71,11.33,7
+95,Comic Book - Variant 1,Books,9.77,6.56,20
+96,Comic Book - Variant 2,Books,25.82,13.78,16
+97,Comic Book - Variant 3,Books,8.19,5.01,21
+98,Comic Book - Variant 4,Books,13.99,8.62,20
